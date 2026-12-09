@@ -1,4 +1,4 @@
-# Hi, I'm Ngọc Sang (`thuvipne`) 👋
+# Hi, I'm thuvipne (zunzu) 👋
 
 Classic **Nokia Symbian S60** enthusiast & reverse-engineering hobbyist from Vietnam — building ROMPatcher+ patches, binary analysis tools, and tweaks to keep legendary Nokia phones alive.
 
