@@ -7,10 +7,9 @@ Classic **Nokia Symbian S60** enthusiast & reverse-engineering hobbyist from Vie
 
 ---
 
-### ☕ Donate / Ủng hộ tôi một cốc cà phê
+### ☕ Buy Me a Coffee
 
-If my patches or tools helped you bring your classic Nokia back to life, consider buying me a coffee!  
-Nếu các bản patch và công cụ của mình giúp ích cho bạn, mời ủng hộ mình một cốc cà phê nhé!
+If my patches or tools helped bring your classic Nokia back to life, consider supporting my work with a coffee!
 
 [![PayPal](https://img.shields.io/badge/PayPal-Buy%20me%20a%20coffee-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/thuvipne)
 
